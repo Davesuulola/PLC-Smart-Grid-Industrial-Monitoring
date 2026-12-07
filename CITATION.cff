@@ -1,0 +1,5 @@
+cff-version: 1.2.0
+message: "Please cite the research manuscript and the original publications referenced within it."
+title: "Power Line Communication for Smart Grid and Industrial Monitoring: A Critical Literature Review and Proposed Conceptual Framework"
+type: report
+abstract: "Review-based study proposing a conceptual impedance-aware and noise-constrained PLC monitoring framework; no system implementation or experimental validation is included."
